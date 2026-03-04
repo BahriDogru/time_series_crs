@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyCharm specific
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Cache
+*.cache
+*.pkl
+
+# Data science artifacts
+*.tsv
+*.parquet
+*.h5
+*.db
+
+# Model files (if large, keep outside repo or use Git LFS)
+*.model
+*.joblib
+*.sav
+
+# Streamlit / local app state
+.streamlit/
+
+# Experiment tracking (optional, if you don’t want local runs in repo)
+mlruns/
